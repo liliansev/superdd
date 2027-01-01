@@ -40,7 +40,7 @@ Il faut macOS 26 ou plus récent. SuperDD n'est pas validé par Apple, qui exige
 | --- | --- |
 | [Image disque](#image-disque) | Bloquée une fois |
 | [Homebrew](#homebrew) | Bloquée une fois |
-| [Une commande](#une-commande) | Directe |
+| [Une commande](#une-commande) | Directe, mais macOS peut avertir au moment de coller |
 
 Quelle que soit la façon choisie, SuperDD s'[active](#activation) ensuite de la même manière.
 
@@ -61,7 +61,7 @@ brew install --cask liliansev/superdd/superdd
 curl -fsSL https://raw.githubusercontent.com/liliansev/superdd/main/script/install.sh | bash
 ```
 
-Elle télécharge la même image disque, vérifie qu'elle est arrivée intacte et copie l'app dans Applications. macOS ne contrôle pas les apps téléchargées depuis le Terminal, il n'y a donc pas d'avertissement : vous pouvez [lire le script](script/install.sh) avant. Relancez-la pour mettre à jour.
+Elle télécharge la même image disque, vérifie qu'elle est arrivée intacte et copie l'app dans Applications. Elle s'adresse à ceux qui utilisent déjà le Terminal : si vous l'ouvrez rarement, macOS peut afficher un avertissement au moment de coller. Vous pouvez [lire le script](script/install.sh) avant. Relancez-la pour mettre à jour.
 
 ### Si macOS bloque SuperDD
 

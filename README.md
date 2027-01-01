@@ -42,7 +42,7 @@ You need macOS 26 or later. SuperDD is not notarized by Apple, which requires a 
 | --- | --- |
 | [Disk image](#disk-image) | Blocked once |
 | [Homebrew](#homebrew) | Blocked once |
-| [One command](#one-command) | Opens directly |
+| [One command](#one-command) | Opens directly, but macOS may warn you when you paste it |
 
 Whichever way you choose, SuperDD is then [activated](#activation) the same way.
 
@@ -63,7 +63,7 @@ brew install --cask liliansev/superdd/superdd
 curl -fsSL https://raw.githubusercontent.com/liliansev/superdd/main/script/install.sh | bash
 ```
 
-It downloads the same disk image, checks that it arrived intact, and copies the app to Applications. macOS does not check apps downloaded from Terminal, so there is no warning: [read the script](script/install.sh) first if you prefer. Run it again to update.
+It downloads the same disk image, checks that it arrived intact, and copies the app to Applications. It is meant for people who already use Terminal: if you rarely open it, macOS may warn you when you paste the command. You can [read the script](script/install.sh) first. Run it again to update.
 
 ### If macOS blocks SuperDD
 
